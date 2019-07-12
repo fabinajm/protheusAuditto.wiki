@@ -1,3 +1,4 @@
 Welcome to the protheusAuditto wiki!
 
-![Fluxo de Programas de Instalação](001.Instalação.png)
+
+![](https://github.com/fabinajm/protheusAuditto/blob/master/001.Instala%C3%A7%C3%A3o.png)
