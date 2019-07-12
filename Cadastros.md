@@ -1,0 +1,1 @@
+Pega os cadastros do Protheus que são enviados para o Auditto, para revisão
