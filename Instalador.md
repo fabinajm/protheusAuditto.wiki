@@ -1,3 +1,10 @@
-Neste tutorial mostrarei como funciona os programas do Projeto Protheus & Auditto, para facilitar o entendimento da equipe de desenvolvimento do produto.
+A instalação do produto, busca pelas apis de configuração os dados de dicionários de dados a serem criados no cliente, ele é responsável por criar a SX2, SIX, SX3 e SX6 com o código das tabelas informadas na tela de parâmetros do programa.
 
-Tudo começa com a instalação do produto, o f
+Como funciona os fontes:
+
+* XMLAM001.prw - 
+* XMLAU001.prw
+* XMLAU002.prw
+* GENAU001.prw
+* GENMU001.prw
+* GENMU002.prw
