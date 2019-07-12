@@ -2,9 +2,8 @@ A instalação do produto, busca pelas apis de configuração os dados de dicion
 
 Como funciona os fontes:
 
-* XMLAM001.prw - 
-* XMLAU001.prw
-* XMLAU002.prw
-* GENAU001.prw
-* GENMU001.prw
-* GENMU002.prw
+* XMLAM001.prw - Tela de instalação, parâmetros de preenchimento do cliente, chamada via programa inicial, é preciso criar o ponto de entrada XMLPU001 antes de executar essa rotina, também é preciso ter usuário e senha para acesso na api.
+
+* XMLAU001.prw - Baixa os dicionários da API, caso ocorra algum erro de conexão, autenticação, etc, ele retorna esse erro para a tela, para demonstração das informações.
+
+* XMLAU002.prw - Ele atualiza os dados no dicionário, ou seja, os dados baixados no XMLAU001 são gravados nos dicionários.
